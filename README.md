@@ -34,7 +34,7 @@ The pictures are drawn illustrations, labelled as such in the image, not photogr
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Writes `out/entry.png`, a 1024 by 1024 image, 311,705 bytes. Node 22, standard library only, no network. Two runs produce byte-identical output (md5 0fc5fe8379c7d585d0252d079d448ffe).
+Writes `out/entry.png`, a 1024 by 1024 image, 312,182 bytes. Node 22, standard library only, no network. Two runs produce byte-identical output (md5 c6f52d73b32b4ff77346b082dd84a7c3).
 
 ## License
 
